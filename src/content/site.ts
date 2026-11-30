@@ -47,8 +47,8 @@ export const site = {
 } as const;
 
 export const images = {
-  hero: { src: "/images/joana-hero.webp", w: 1194, h: 1000, alt: "Joana Verenuci, profissional de estética avançada, sorrindo com a mão apoiada no rosto" },
-  about: { src: "/images/joana-sobre.webp", w: 600, h: 600, alt: "Retrato de Joana Verenuci vestindo branco" },
+  hero: { src: "/images/joana-hero.webp", w: 1370, h: 1148, alt: "Joana Verenuci, profissional de estética avançada, sorrindo com a mão apoiada no rosto" },
+  about: { src: "/images/joana-sobre.webp", w: 1024, h: 1536, alt: "Retrato de Joana Verenuci vestindo blusa branca de renda e calça de alfaiataria" },
 };
 
 export const nav = [

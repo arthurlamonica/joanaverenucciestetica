@@ -38,7 +38,7 @@ export function Instagram() {
           </Reveal>
           <Mask className="t3 ig-cell">
             <a className="ig-tile" {...ext} aria-label="Instagram de Joana Verenuci">
-              <Image src={images.about.src} alt={images.about.alt} fill sizes="(max-width: 860px) 34vw, 240px" />
+              <Image src={images.about.src} alt={images.about.alt} fill sizes="(max-width: 860px) 34vw, 240px" style={{ objectPosition: "50% 12%" }} />
               <span className="ov"><IgIcon strokeWidth={1.2} /></span>
             </a>
           </Mask>

@@ -41,7 +41,7 @@ npm run build                # confere a build de produção
 
 ## Sobre as imagens
 
-- Fotos da Joana: ampliadas (2× e 4×) com redução de ruído de compressão e nitidez suave. A foto de "Sobre" veio com 150×150 px; para nitidez máxima, peça o arquivo original.
+- Fotos da Joana: versões em alta qualidade enviadas pela cliente (1370×1148 e 1024×1536), convertidas para WebP.
 - Fotos de resultados: **apenas** separadas na linha de divisão original e reamostradas (Lanczos). Sem retoque, filtro, IA ou qualquer alteração de conteúdo.
 
 ## Interações
